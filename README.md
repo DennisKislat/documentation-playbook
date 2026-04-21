@@ -1,6 +1,6 @@
 # Documentation Playbook
 
-> Einheitlicher Rahmen für die Dokumentation von 120+ Applikationen in einer heterogenen IT-Landschaft ohne vorhandenes Know-How.
+> Einheitlicher Rahmen für die Dokumentation von beliebigen Applikationen jeglicher Art in einer heterogenen IT-Landschaft ohne vorhandenes Know-How.
 
 ## Dokumentations-Qualität (Header)
 
